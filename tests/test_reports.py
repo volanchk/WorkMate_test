@@ -1,9 +1,9 @@
 import pytest
-from src.performance_analyzer.reports import (
+from src.reports import (
     gen_performance_report,
     generate_report,
 )
-from src.performance_analyzer.core import Developer
+from src.core import Developer
 
 
 def test_generate_performance_report():

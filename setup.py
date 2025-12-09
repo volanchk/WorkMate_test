@@ -10,7 +10,7 @@ setup(
     ],
     entry_points={
         "console_scripts": [
-            "analyze-performance=performance_analyzer.cli:main",
+            "analyze-performance=cli:main",
         ],
     },
     python_requires=">=3.8",

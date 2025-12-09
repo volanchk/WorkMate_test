@@ -1,6 +1,6 @@
 from typing import List, Dict, Any
 from tabulate import tabulate
-from .core import Developer, calculate_position_performance
+from core import Developer, calculate_position_performance
 
 
 def gen_performance_report(position_stats: Dict[str, Dict[str, Any]]) -> str:

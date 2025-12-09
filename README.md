@@ -19,4 +19,4 @@ pip install -r requirements-dev.txt
 analyze-performance --files file1.csv file2.csv --report performance
 
 # Или с помощью Python модуля
-python -m performance_analyzer.cli --files file1.csv --report performance
+python -m cli --files file1.csv --report performance

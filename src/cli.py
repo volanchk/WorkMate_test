@@ -1,8 +1,8 @@
 import argparse
 import sys
 from pathlib import Path
-from .reports import generate_report
-from .utils import read_csv_files
+from reports import generate_report
+from utils import read_csv_files
 
 
 def create_parser():

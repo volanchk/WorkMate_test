@@ -1,5 +1,5 @@
 from typing import List
-from .core import read_csv_file, Developer
+from core import read_csv_file, Developer
 
 
 def read_csv_files(file_paths: List[str]) -> List[Developer]:

@@ -2,7 +2,7 @@ import pytest
 import tempfile
 import csv
 from pathlib import Path
-from src.performance_analyzer.core import (
+from src.core import (
     Developer,
     read_csv_file,
     calculate_position_performance,

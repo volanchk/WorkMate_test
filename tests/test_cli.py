@@ -1,7 +1,7 @@
 import pytest
 import tempfile
 from pathlib import Path
-from src.performance_analyzer.cli import create_parser, validate_files
+from src.cli import create_parser, validate_files
 
 
 def test_create_parser():
